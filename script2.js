@@ -27,3 +27,6 @@ removeButton.addEventListener("click", () => {
   const lastText = document.querySelector("p:last-of-type");
   if (lastText) lastText.remove();
 });
+
+const headerOne = document.querySelector("h1");
+headerOne.textContent = "Isabelle";
